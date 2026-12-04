@@ -1,0 +1,21 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "pattern": [
+  " # ",
+  "#X#"
+ ],
+ "key": {
+  "#": {
+   "type": "forge:ore_dict",
+   "ore": "ingotBrass"
+  },
+  "X": {
+   "type": "forge:ore_dict",
+   "ore": "blockGlassColorless"
+  }
+ },
+ "result": {
+  "item": "createdeco:brass_window",
+  "count": 2
+ }
+}

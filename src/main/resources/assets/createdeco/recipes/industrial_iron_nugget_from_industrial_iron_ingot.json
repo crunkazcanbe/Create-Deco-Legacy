@@ -1,0 +1,12 @@
+{
+ "type": "minecraft:crafting_shapeless",
+ "ingredients": [
+  {
+   "item": "createdeco:industrial_iron_ingot"
+  }
+ ],
+ "result": {
+  "item": "createdeco:industrial_iron_nugget",
+  "count": 9
+ }
+}

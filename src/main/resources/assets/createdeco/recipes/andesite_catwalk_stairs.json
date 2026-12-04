@@ -1,0 +1,19 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "pattern": [
+  " c",
+  "cb"
+ ],
+ "key": {
+  "b": {
+   "item": "createdeco:andesite_bars"
+  },
+  "c": {
+   "item": "createdeco:andesite_catwalk"
+  }
+ },
+ "result": {
+  "item": "createdeco:andesite_catwalk_stairs",
+  "count": 2
+ }
+}

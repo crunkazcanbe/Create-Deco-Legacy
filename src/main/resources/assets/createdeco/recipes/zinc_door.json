@@ -1,0 +1,18 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "pattern": [
+  "mm",
+  "mm",
+  "mm"
+ ],
+ "key": {
+  "m": {
+   "type": "forge:ore_dict",
+   "ore": "ingotZinc"
+  }
+ },
+ "result": {
+  "item": "createdeco:zinc_door",
+  "count": 3
+ }
+}

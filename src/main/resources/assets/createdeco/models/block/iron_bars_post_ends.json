@@ -1,0 +1,7 @@
+{
+ "parent": "block/iron_bars_post_ends",
+ "textures": {
+  "edge": "minecraft:blocks/iron_bars",
+  "particle": "minecraft:blocks/iron_bars"
+ }
+}

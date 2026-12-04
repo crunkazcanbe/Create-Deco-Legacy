@@ -1,0 +1,24 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "pattern": [
+  "n",
+  "t",
+  "p"
+ ],
+ "key": {
+  "n": {
+   "type": "forge:ore_dict",
+   "ore": "nuggetBrass"
+  },
+  "p": {
+   "type": "forge:ore_dict",
+   "ore": "plateBrass"
+  },
+  "t": {
+   "item": "minecraft:redstone_torch"
+  }
+ },
+ "result": {
+  "item": "createdeco:red_brass_lamp"
+ }
+}

@@ -1,0 +1,21 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "pattern": [
+  "psp",
+  "psp"
+ ],
+ "key": {
+  "p": {
+   "type": "forge:ore_dict",
+   "ore": "plateZinc"
+  },
+  "s": {
+   "type": "forge:ore_dict",
+   "ore": "string"
+  }
+ },
+ "result": {
+  "item": "createdeco:zinc_mesh_fence",
+  "count": 16
+ }
+}

@@ -1,0 +1,21 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "pattern": [
+  " p ",
+  "pBp",
+  " p "
+ ],
+ "key": {
+  "B": {
+   "item": "createdeco:zinc_bars"
+  },
+  "p": {
+   "type": "forge:ore_dict",
+   "ore": "plateZinc"
+  }
+ },
+ "result": {
+  "item": "createdeco:zinc_catwalk",
+  "count": 4
+ }
+}

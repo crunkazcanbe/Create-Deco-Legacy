@@ -1,0 +1,17 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "pattern": [
+  " p",
+  "pp"
+ ],
+ "key": {
+  "p": {
+   "type": "forge:ore_dict",
+   "ore": "plateAndesiteAlloy"
+  }
+ },
+ "result": {
+  "item": "createdeco:andesite_support_wedge",
+  "count": 3
+ }
+}

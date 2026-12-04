@@ -1,0 +1,24 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "pattern": [
+  "n",
+  "t",
+  "p"
+ ],
+ "key": {
+  "n": {
+   "item": "create:ingredient",
+   "data": 15
+  },
+  "p": {
+   "type": "forge:ore_dict",
+   "ore": "plateAndesiteAlloy"
+  },
+  "t": {
+   "item": "minecraft:torch"
+  }
+ },
+ "result": {
+  "item": "createdeco:yellow_andesite_lamp"
+ }
+}

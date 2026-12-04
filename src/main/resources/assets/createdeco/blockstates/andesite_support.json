@@ -1,0 +1,30 @@
+{
+ "variants": {
+  "facing=down": {
+   "model": "createdeco:andesite_support",
+   "x": 180
+  },
+  "facing=east": {
+   "model": "createdeco:andesite_support",
+   "x": 90,
+   "y": 90
+  },
+  "facing=north": {
+   "model": "createdeco:andesite_support",
+   "x": 90
+  },
+  "facing=south": {
+   "model": "createdeco:andesite_support",
+   "x": 90,
+   "y": 180
+  },
+  "facing=up": {
+   "model": "createdeco:andesite_support"
+  },
+  "facing=west": {
+   "model": "createdeco:andesite_support",
+   "x": 90,
+   "y": 270
+  }
+ }
+}

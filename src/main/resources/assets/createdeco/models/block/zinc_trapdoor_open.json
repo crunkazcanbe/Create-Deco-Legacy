@@ -1,0 +1,6 @@
+{
+ "parent": "block/trapdoor_open",
+ "textures": {
+  "texture": "createdeco:block/palettes/doors/zinc_trapdoor"
+ }
+}

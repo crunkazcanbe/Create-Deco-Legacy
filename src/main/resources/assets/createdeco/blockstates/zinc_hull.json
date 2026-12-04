@@ -1,0 +1,27 @@
+{
+ "variants": {
+  "facing=down": {
+   "model": "createdeco:zinc_hull",
+   "x": 270
+  },
+  "facing=east": {
+   "model": "createdeco:zinc_hull",
+   "y": 270
+  },
+  "facing=north": {
+   "model": "createdeco:zinc_hull",
+   "y": 180
+  },
+  "facing=south": {
+   "model": "createdeco:zinc_hull"
+  },
+  "facing=up": {
+   "model": "createdeco:zinc_hull",
+   "x": 90
+  },
+  "facing=west": {
+   "model": "createdeco:zinc_hull",
+   "y": 90
+  }
+ }
+}

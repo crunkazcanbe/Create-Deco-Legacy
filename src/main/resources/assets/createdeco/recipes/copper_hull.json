@@ -1,0 +1,22 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "pattern": [
+  " m ",
+  "mpm",
+  " m "
+ ],
+ "key": {
+  "m": {
+   "type": "forge:ore_dict",
+   "ore": "plateCopper"
+  },
+  "p": {
+   "type": "forge:ore_dict",
+   "ore": "blockCopper"
+  }
+ },
+ "result": {
+  "item": "createdeco:copper_hull",
+  "count": 2
+ }
+}

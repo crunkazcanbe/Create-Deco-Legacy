@@ -1,0 +1,22 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "pattern": [
+  " m ",
+  "mpm",
+  " m "
+ ],
+ "key": {
+  "m": {
+   "type": "forge:ore_dict",
+   "ore": "plateIndustrialIron"
+  },
+  "p": {
+   "type": "forge:ore_dict",
+   "ore": "blockIndustrialIron"
+  }
+ },
+ "result": {
+  "item": "createdeco:industrial_iron_hull",
+  "count": 2
+ }
+}

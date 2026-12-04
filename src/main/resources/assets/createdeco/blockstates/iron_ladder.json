@@ -1,0 +1,19 @@
+{
+ "variants": {
+  "facing=east": {
+   "model": "createdeco:iron_ladder",
+   "y": 90
+  },
+  "facing=north": {
+   "model": "createdeco:iron_ladder"
+  },
+  "facing=south": {
+   "model": "createdeco:iron_ladder",
+   "y": 180
+  },
+  "facing=west": {
+   "model": "createdeco:iron_ladder",
+   "y": 270
+  }
+ }
+}

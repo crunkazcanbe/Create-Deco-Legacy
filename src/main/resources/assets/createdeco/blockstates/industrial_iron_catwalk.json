@@ -1,0 +1,17 @@
+{
+ "multipart": [
+  {
+   "apply": {
+    "model": "createdeco:industrial_iron_catwalk"
+   }
+  },
+  {
+   "apply": {
+    "model": "createdeco:industrial_iron_catwalk_support"
+   },
+   "when": {
+    "bottom": "true"
+   }
+  }
+ ]
+}

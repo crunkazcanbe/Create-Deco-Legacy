@@ -1,0 +1,7 @@
+{
+ "parent": "block/door_top_rh",
+ "textures": {
+  "bottom": "createdeco:block/palettes/doors/industrial_iron_door_bottom",
+  "top": "createdeco:block/palettes/doors/industrial_iron_door_top"
+ }
+}

@@ -1,0 +1,19 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "pattern": [
+  " c",
+  "cb"
+ ],
+ "key": {
+  "b": {
+   "item": "createdeco:brass_bars"
+  },
+  "c": {
+   "item": "createdeco:brass_catwalk"
+  }
+ },
+ "result": {
+  "item": "createdeco:brass_catwalk_stairs",
+  "count": 2
+ }
+}

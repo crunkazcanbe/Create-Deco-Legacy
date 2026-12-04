@@ -1,0 +1,24 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "pattern": [
+  "CS",
+  "SB"
+ ],
+ "key": {
+  "B": {
+   "type": "forge:ore_dict",
+   "ore": "chestWood"
+  },
+  "C": {
+   "type": "forge:ore_dict",
+   "ore": "dyePurple"
+  },
+  "S": {
+   "type": "forge:ore_dict",
+   "ore": "plateIron"
+  }
+ },
+ "result": {
+  "item": "createdeco:purple_shipping_container"
+ }
+}

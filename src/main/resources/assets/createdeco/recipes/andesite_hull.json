@@ -1,0 +1,22 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "pattern": [
+  " m ",
+  "mpm",
+  " m "
+ ],
+ "key": {
+  "m": {
+   "type": "forge:ore_dict",
+   "ore": "plateAndesiteAlloy"
+  },
+  "p": {
+   "item": "create:metal",
+   "data": 0
+  }
+ },
+ "result": {
+  "item": "createdeco:andesite_hull",
+  "count": 2
+ }
+}

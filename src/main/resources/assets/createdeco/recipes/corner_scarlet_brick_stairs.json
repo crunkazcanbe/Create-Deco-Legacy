@@ -1,0 +1,17 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "pattern": [
+  "X  ",
+  "XX ",
+  "XXX"
+ ],
+ "key": {
+  "X": {
+   "item": "createdeco:corner_scarlet_bricks"
+  }
+ },
+ "result": {
+  "item": "createdeco:corner_scarlet_brick_stairs",
+  "count": 4
+ }
+}

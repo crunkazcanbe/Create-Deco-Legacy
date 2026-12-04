@@ -1,0 +1,6 @@
+{
+ "parent": "block/wall_side",
+ "textures": {
+  "wall": "createdeco:block/palettes/bricks/pearl/mossy_pearl_bricks"
+ }
+}

@@ -1,0 +1,17 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "pattern": [
+  "mm",
+  "mm"
+ ],
+ "key": {
+  "m": {
+   "type": "forge:ore_dict",
+   "ore": "plateCopper"
+  }
+ },
+ "result": {
+  "item": "createdeco:copper_sheet_metal",
+  "count": 4
+ }
+}

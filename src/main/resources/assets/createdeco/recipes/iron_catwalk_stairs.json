@@ -1,0 +1,19 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "pattern": [
+  " c",
+  "cb"
+ ],
+ "key": {
+  "b": {
+   "item": "minecraft:iron_bars"
+  },
+  "c": {
+   "item": "createdeco:iron_catwalk"
+  }
+ },
+ "result": {
+  "item": "createdeco:iron_catwalk_stairs",
+  "count": 2
+ }
+}

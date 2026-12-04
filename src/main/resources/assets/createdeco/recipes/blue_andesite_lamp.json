@@ -1,0 +1,24 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "pattern": [
+  "n",
+  "t",
+  "p"
+ ],
+ "key": {
+  "n": {
+   "item": "create:ingredient",
+   "data": 15
+  },
+  "p": {
+   "type": "forge:ore_dict",
+   "ore": "plateAndesiteAlloy"
+  },
+  "t": {
+   "item": "minecraft:prismarine_crystals"
+  }
+ },
+ "result": {
+  "item": "createdeco:blue_andesite_lamp"
+ }
+}

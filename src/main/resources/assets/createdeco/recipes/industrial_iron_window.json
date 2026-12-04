@@ -1,0 +1,21 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "pattern": [
+  " # ",
+  "#X#"
+ ],
+ "key": {
+  "#": {
+   "type": "forge:ore_dict",
+   "ore": "ingotIndustrialIron"
+  },
+  "X": {
+   "type": "forge:ore_dict",
+   "ore": "blockGlassColorless"
+  }
+ },
+ "result": {
+  "item": "createdeco:industrial_iron_window",
+  "count": 2
+ }
+}

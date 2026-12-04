@@ -1,0 +1,14 @@
+{
+ "type": "minecraft:crafting_shapeless",
+ "ingredients": [
+  {
+   "item": "createdeco:verdant_bricks"
+  },
+  {
+   "item": "minecraft:vine"
+  }
+ ],
+ "result": {
+  "item": "createdeco:mossy_verdant_bricks"
+ }
+}

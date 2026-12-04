@@ -1,0 +1,21 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "pattern": [
+  " p ",
+  "pBp",
+  " p "
+ ],
+ "key": {
+  "B": {
+   "item": "createdeco:copper_bars"
+  },
+  "p": {
+   "type": "forge:ore_dict",
+   "ore": "plateCopper"
+  }
+ },
+ "result": {
+  "item": "createdeco:copper_catwalk",
+  "count": 4
+ }
+}

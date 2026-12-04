@@ -1,0 +1,17 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "pattern": [
+  "X  ",
+  "XX ",
+  "XXX"
+ ],
+ "key": {
+  "X": {
+   "item": "createdeco:short_pearl_bricks"
+  }
+ },
+ "result": {
+  "item": "createdeco:short_pearl_brick_stairs",
+  "count": 4
+ }
+}

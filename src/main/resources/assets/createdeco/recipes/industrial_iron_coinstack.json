@@ -1,0 +1,20 @@
+{
+ "type": "minecraft:crafting_shapeless",
+ "ingredients": [
+  {
+   "item": "createdeco:industrial_iron_coin"
+  },
+  {
+   "item": "createdeco:industrial_iron_coin"
+  },
+  {
+   "item": "createdeco:industrial_iron_coin"
+  },
+  {
+   "item": "createdeco:industrial_iron_coin"
+  }
+ ],
+ "result": {
+  "item": "createdeco:industrial_iron_coinstack"
+ }
+}

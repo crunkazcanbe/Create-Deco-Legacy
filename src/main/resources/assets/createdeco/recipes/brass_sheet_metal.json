@@ -1,0 +1,17 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "pattern": [
+  "mm",
+  "mm"
+ ],
+ "key": {
+  "m": {
+   "type": "forge:ore_dict",
+   "ore": "plateBrass"
+  }
+ },
+ "result": {
+  "item": "createdeco:brass_sheet_metal",
+  "count": 4
+ }
+}

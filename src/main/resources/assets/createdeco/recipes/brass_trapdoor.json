@@ -1,0 +1,16 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "pattern": [
+  "mm",
+  "mm"
+ ],
+ "key": {
+  "m": {
+   "type": "forge:ore_dict",
+   "ore": "ingotBrass"
+  }
+ },
+ "result": {
+  "item": "createdeco:brass_trapdoor"
+ }
+}

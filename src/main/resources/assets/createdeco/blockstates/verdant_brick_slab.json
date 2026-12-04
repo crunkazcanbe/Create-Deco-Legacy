@@ -1,0 +1,13 @@
+{
+ "variants": {
+  "type=bottom": {
+   "model": "createdeco:verdant_brick_slab"
+  },
+  "type=double": {
+   "model": "createdeco:verdant_bricks"
+  },
+  "type=top": {
+   "model": "createdeco:verdant_brick_slab_top"
+  }
+ }
+}

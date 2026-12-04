@@ -1,0 +1,21 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "pattern": [
+  "ppp",
+  "B B",
+  "B B"
+ ],
+ "key": {
+  "B": {
+   "item": "createdeco:andesite_bars"
+  },
+  "p": {
+   "type": "forge:ore_dict",
+   "ore": "plateAndesiteAlloy"
+  }
+ },
+ "result": {
+  "item": "createdeco:andesite_catwalk_railing",
+  "count": 8
+ }
+}

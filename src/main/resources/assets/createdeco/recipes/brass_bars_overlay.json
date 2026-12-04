@@ -1,0 +1,17 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "pattern": [
+  "ppp",
+  "ppp"
+ ],
+ "key": {
+  "p": {
+   "type": "forge:ore_dict",
+   "ore": "plateBrass"
+  }
+ },
+ "result": {
+  "item": "createdeco:brass_bars_overlay",
+  "count": 16
+ }
+}

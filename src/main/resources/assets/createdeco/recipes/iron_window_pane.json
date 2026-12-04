@@ -1,0 +1,16 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "pattern": [
+  "###",
+  "###"
+ ],
+ "key": {
+  "#": {
+   "item": "createdeco:iron_window"
+  }
+ },
+ "result": {
+  "item": "createdeco:iron_window_pane",
+  "count": 16
+ }
+}

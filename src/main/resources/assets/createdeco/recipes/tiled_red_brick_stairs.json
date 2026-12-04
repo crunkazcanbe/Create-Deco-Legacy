@@ -1,0 +1,17 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "pattern": [
+  "X  ",
+  "XX ",
+  "XXX"
+ ],
+ "key": {
+  "X": {
+   "item": "createdeco:tiled_red_bricks"
+  }
+ },
+ "result": {
+  "item": "createdeco:tiled_red_brick_stairs",
+  "count": 4
+ }
+}

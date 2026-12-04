@@ -1,0 +1,17 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "pattern": [
+  "X  ",
+  "XX ",
+  "XXX"
+ ],
+ "key": {
+  "X": {
+   "item": "createdeco:umber_bricks"
+  }
+ },
+ "result": {
+  "item": "createdeco:umber_brick_stairs",
+  "count": 4
+ }
+}

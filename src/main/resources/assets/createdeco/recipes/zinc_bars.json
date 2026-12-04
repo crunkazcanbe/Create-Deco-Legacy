@@ -1,0 +1,17 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "pattern": [
+  "bbb",
+  "bbb"
+ ],
+ "key": {
+  "b": {
+   "type": "forge:ore_dict",
+   "ore": "ingotZinc"
+  }
+ },
+ "result": {
+  "item": "createdeco:zinc_bars",
+  "count": 16
+ }
+}

@@ -1,0 +1,21 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "pattern": [
+  "ppp",
+  "B B",
+  "B B"
+ ],
+ "key": {
+  "B": {
+   "item": "createdeco:industrial_iron_bars"
+  },
+  "p": {
+   "type": "forge:ore_dict",
+   "ore": "plateIndustrialIron"
+  }
+ },
+ "result": {
+  "item": "createdeco:industrial_iron_catwalk_railing",
+  "count": 8
+ }
+}

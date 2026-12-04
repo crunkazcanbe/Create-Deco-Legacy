@@ -1,0 +1,18 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "pattern": [
+  " b ",
+  "b b",
+  " b "
+ ],
+ "key": {
+  "b": {
+   "type": "forge:ore_dict",
+   "ore": "ingotBrass"
+  }
+ },
+ "result": {
+  "item": "createdeco:brass_support",
+  "count": 4
+ }
+}

@@ -1,0 +1,16 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "pattern": [
+  "XXX",
+  "XXX"
+ ],
+ "key": {
+  "X": {
+   "item": "createdeco:long_umber_bricks"
+  }
+ },
+ "result": {
+  "item": "createdeco:long_umber_brick_wall",
+  "count": 6
+ }
+}

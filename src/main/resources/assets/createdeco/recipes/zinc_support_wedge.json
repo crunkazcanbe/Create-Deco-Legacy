@@ -1,0 +1,17 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "pattern": [
+  " p",
+  "pp"
+ ],
+ "key": {
+  "p": {
+   "type": "forge:ore_dict",
+   "ore": "plateZinc"
+  }
+ },
+ "result": {
+  "item": "createdeco:zinc_support_wedge",
+  "count": 3
+ }
+}

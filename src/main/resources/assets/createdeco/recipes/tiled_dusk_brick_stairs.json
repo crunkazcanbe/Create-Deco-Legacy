@@ -1,0 +1,17 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "pattern": [
+  "X  ",
+  "XX ",
+  "XXX"
+ ],
+ "key": {
+  "X": {
+   "item": "createdeco:tiled_dusk_bricks"
+  }
+ },
+ "result": {
+  "item": "createdeco:tiled_dusk_brick_stairs",
+  "count": 4
+ }
+}

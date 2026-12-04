@@ -1,0 +1,13 @@
+{
+ "variants": {
+  "type=bottom": {
+   "model": "createdeco:long_blue_brick_slab"
+  },
+  "type=double": {
+   "model": "createdeco:long_blue_bricks"
+  },
+  "type=top": {
+   "model": "createdeco:long_blue_brick_slab_top"
+  }
+ }
+}

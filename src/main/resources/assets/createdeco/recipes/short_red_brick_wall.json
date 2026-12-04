@@ -1,0 +1,16 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "pattern": [
+  "XXX",
+  "XXX"
+ ],
+ "key": {
+  "X": {
+   "item": "createdeco:short_red_bricks"
+  }
+ },
+ "result": {
+  "item": "createdeco:short_red_brick_wall",
+  "count": 6
+ }
+}

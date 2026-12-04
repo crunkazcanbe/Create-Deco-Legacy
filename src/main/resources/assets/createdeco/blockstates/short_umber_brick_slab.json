@@ -1,0 +1,13 @@
+{
+ "variants": {
+  "type=bottom": {
+   "model": "createdeco:short_umber_brick_slab"
+  },
+  "type=double": {
+   "model": "createdeco:short_umber_bricks"
+  },
+  "type=top": {
+   "model": "createdeco:short_umber_brick_slab_top"
+  }
+ }
+}

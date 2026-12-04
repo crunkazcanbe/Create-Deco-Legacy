@@ -1,0 +1,25 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "pattern": [
+  "n",
+  "t",
+  "p"
+ ],
+ "key": {
+  "n": {
+   "type": "forge:ore_dict",
+   "ore": "nuggetBrass"
+  },
+  "p": {
+   "type": "forge:ore_dict",
+   "ore": "plateBrass"
+  },
+  "t": {
+   "type": "forge:ore_dict",
+   "ore": "dustGlowstone"
+  }
+ },
+ "result": {
+  "item": "createdeco:green_brass_lamp"
+ }
+}

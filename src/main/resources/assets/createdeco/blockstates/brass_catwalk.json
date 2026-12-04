@@ -1,0 +1,17 @@
+{
+ "multipart": [
+  {
+   "apply": {
+    "model": "createdeco:brass_catwalk"
+   }
+  },
+  {
+   "apply": {
+    "model": "createdeco:brass_catwalk_support"
+   },
+   "when": {
+    "bottom": "true"
+   }
+  }
+ ]
+}

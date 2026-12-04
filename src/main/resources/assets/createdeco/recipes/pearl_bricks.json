@@ -1,0 +1,21 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "pattern": [
+  "bbb",
+  "bab",
+  "bbb"
+ ],
+ "key": {
+  "a": {
+   "item": "create:natural_orestone",
+   "data": 2
+  },
+  "b": {
+   "item": "minecraft:brick"
+  }
+ },
+ "result": {
+  "item": "createdeco:pearl_bricks",
+  "count": 4
+ }
+}

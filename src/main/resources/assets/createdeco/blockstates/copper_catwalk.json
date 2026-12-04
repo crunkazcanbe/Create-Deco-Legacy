@@ -1,0 +1,17 @@
+{
+ "multipart": [
+  {
+   "apply": {
+    "model": "createdeco:copper_catwalk"
+   }
+  },
+  {
+   "apply": {
+    "model": "createdeco:copper_catwalk_support"
+   },
+   "when": {
+    "bottom": "true"
+   }
+  }
+ ]
+}

@@ -1,0 +1,16 @@
+{
+ "type": "minecraft:crafting_shapeless",
+ "ingredients": [
+  {
+   "type": "forge:ore_dict",
+   "ore": "createdecoPlacard"
+  },
+  {
+   "type": "forge:ore_dict",
+   "ore": "dyeCyan"
+  }
+ ],
+ "result": {
+  "item": "createdeco:cyan_placard"
+ }
+}

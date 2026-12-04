@@ -1,0 +1,11 @@
+{
+ "variants": {
+  "axis=x": {
+   "model": "createdeco:magenta_shipping_container",
+   "y": 90
+  },
+  "axis=z": {
+   "model": "createdeco:magenta_shipping_container"
+  }
+ }
+}

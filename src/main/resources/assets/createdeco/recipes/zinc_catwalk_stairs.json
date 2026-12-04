@@ -1,0 +1,19 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "pattern": [
+  " c",
+  "cb"
+ ],
+ "key": {
+  "b": {
+   "item": "createdeco:zinc_bars"
+  },
+  "c": {
+   "item": "createdeco:zinc_catwalk"
+  }
+ },
+ "result": {
+  "item": "createdeco:zinc_catwalk_stairs",
+  "count": 2
+ }
+}

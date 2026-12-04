@@ -1,0 +1,6 @@
+{
+ "parent": "block/trapdoor_top",
+ "textures": {
+  "texture": "createdeco:block/palettes/doors/brass_trapdoor"
+ }
+}

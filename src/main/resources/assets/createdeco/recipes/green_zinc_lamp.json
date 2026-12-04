@@ -1,0 +1,25 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "pattern": [
+  "n",
+  "t",
+  "p"
+ ],
+ "key": {
+  "n": {
+   "type": "forge:ore_dict",
+   "ore": "nuggetZinc"
+  },
+  "p": {
+   "type": "forge:ore_dict",
+   "ore": "plateZinc"
+  },
+  "t": {
+   "type": "forge:ore_dict",
+   "ore": "dustGlowstone"
+  }
+ },
+ "result": {
+  "item": "createdeco:green_zinc_lamp"
+ }
+}

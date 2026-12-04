@@ -1,0 +1,15 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "pattern": [
+  "XXX"
+ ],
+ "key": {
+  "X": {
+   "item": "createdeco:verdant_bricks"
+  }
+ },
+ "result": {
+  "item": "createdeco:verdant_brick_slab",
+  "count": 6
+ }
+}

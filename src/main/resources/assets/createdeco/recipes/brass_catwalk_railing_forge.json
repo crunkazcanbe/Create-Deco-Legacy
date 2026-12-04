@@ -1,0 +1,21 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "pattern": [
+  "ppp",
+  "B B",
+  "B B"
+ ],
+ "key": {
+  "B": {
+   "item": "createdeco:brass_bars"
+  },
+  "p": {
+   "type": "forge:ore_dict",
+   "ore": "plateBrass"
+  }
+ },
+ "result": {
+  "item": "createdeco:brass_catwalk_railing",
+  "count": 8
+ }
+}
