@@ -22,7 +22,7 @@ import org.apache.logging.log4j.Logger;
  * Create Deco Legacy - a 1.12.2 port of Create Deco (talrey, CC0 / MIT) as an add-on for Create Legacy+.
  * MIT; see META-INF/LICENSE and META-INF/NOTICE.md.
  */
-@Mod(modid = CreateDeco.MODID, name = "Create Deco Legacy", version = "0.1.0", dependencies = "required-after:create;required-after:melonlib", acceptedMinecraftVersions = "1.12.2")
+@Mod(modid = CreateDeco.MODID, name = "Create Deco Legacy", version = "0.2.0", dependencies = "required-after:create;required-after:melonlib", acceptedMinecraftVersions = "1.12.2")
 public class CreateDeco {
     public static final String MODID = "createdeco";
     public static final Logger LOG = LogManager.getLogger("createdeco");

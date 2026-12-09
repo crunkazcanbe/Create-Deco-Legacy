@@ -31,7 +31,7 @@ public final class DContent {
     public static final String[] LAMP_COLORS = {"yellow", "red", "green", "blue"};
     public static final String[] DECALS = {"creeper", "cross", "down", "down_left", "down_right", "electrical", "fire_diamond", "fire",
             "flow", "fluid", "ice", "left", "no_entry", "radioactive", "right", "skull", "top_left", "top_right", "up", "warning"};
-    public static final String[] COIN_METALS = {"brass", "copper", "gold", "industrial_iron", "iron", "zinc"};
+    public static final String[] COIN_METALS = {"brass", "copper", "gold", "industrial_iron", "iron", "netherite", "zinc"};
     public static final String[] BRICK_COLORS = {"blue", "dean", "dusk", "pearl", "red", "scarlet", "umber", "verdant"};
     public static final String[] BRICK_VARIANTS = {"", "corner_", "cracked_", "long_", "mossy_", "short_", "tiled_"};
 
@@ -83,6 +83,7 @@ public final class DContent {
         item("zinc_sheet");
         item("industrial_iron_ingot");
         item("industrial_iron_nugget");
+        item("netherite_nugget");   // upstream: netherite ingot <-> 9 nuggets (Future MC's ingot here)
         for (String m : COIN_METALS) item(m + "_coin");
 
         for (String m : METALS) metal(m);
@@ -138,6 +139,7 @@ public final class DContent {
         CreateDeco.ore("plateZinc", itemOf("zinc_sheet"));
         CreateDeco.ore("ingotIndustrialIron", itemOf("industrial_iron_ingot"));
         CreateDeco.ore("nuggetIndustrialIron", itemOf("industrial_iron_nugget"));
+        CreateDeco.ore("nuggetNetherite", itemOf("netherite_nugget"));
         CreateDeco.ore("createdecoPlacard", Item.getItemFromBlock(net.minecraft.block.Block.getBlockFromName("create:placard")));
         for (String d : DYES) if (!d.equals("white")) CreateDeco.ore("createdecoPlacard", itemOf(d + "_placard"));
         for (String m : COIN_METALS) CreateDeco.ore("coin" + camel(m), itemOf(m + "_coin"));

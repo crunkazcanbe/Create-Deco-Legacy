@@ -62,14 +62,17 @@ public class ClientProxy extends CommonProxy {
         }
         for (String c : DContent.DYES) for (String face : new String[]{"top", "bottom", "front", "side"}) {
             String base = P + "shipping_containers/" + c + "/vault_" + face;
-            m.put(base + "_small", new Object[]{base + "_medium", CTModel.Type.RECTANGLE, false});
+            m.put(base + "_small", new Object[]{base + "_medium", CTModel.Type.RECTANGLE, false, base + "_large"});
         }
         return m;
     }
 
     @SubscribeEvent
     public void stitch(TextureStitchEvent.Pre e) {
-        for (Object[] v : ctSheets().values()) e.getMap().registerSprite(new ResourceLocation((String) v[0]));
+        for (Object[] v : ctSheets().values()) {
+            e.getMap().registerSprite(new ResourceLocation((String) v[0]));
+            if (v.length > 3) e.getMap().registerSprite(new ResourceLocation((String) v[3]));
+        }
     }
 
     @SubscribeEvent
@@ -80,7 +83,9 @@ public class ClientProxy extends CommonProxy {
         for (Map.Entry<String, Object[]> en : ctSheets().entrySet()) {
             TextureAtlasSprite base = atlas.getAtlasSprite(en.getKey()), conn = atlas.getAtlasSprite((String) en.getValue()[0]);
             if (base == missing || conn == missing) { CreateDeco.LOG.warn("CT sprite missing: {}", en.getKey()); continue; }
-            defs.put(base, new CTModel.Def(conn, (CTModel.Type) en.getValue()[1], (Boolean) en.getValue()[2]));
+            Object[] v = en.getValue();
+            TextureAtlasSprite large = v.length > 3 ? atlas.getAtlasSprite((String) v[3]) : null;
+            defs.put(base, new CTModel.Def(conn, (CTModel.Type) v[1], (Boolean) v[2], large == missing ? null : large, en.getKey().endsWith("front_small")));
         }
         Set<String> ct = new HashSet<>();
         for (Block b : DContent.BLOCKS)

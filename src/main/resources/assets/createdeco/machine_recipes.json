@@ -12156,6 +12156,15 @@
    }
   },
   {
+   "id": "createdeco:pressing_coins_netherite_coin",
+   "in": {
+    "item": "createdeco:netherite_nugget"
+   },
+   "out": {
+    "item": "createdeco:netherite_coin"
+   }
+  },
+  {
    "id": "createdeco:pressing_coins_zinc_coin",
    "in": {
     "ore": "nuggetZinc"

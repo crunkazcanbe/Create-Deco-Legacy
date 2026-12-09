@@ -31,7 +31,7 @@ In every Create metal (andesite, brass, copper, iron, zinc, industrial iron, gol
 
 ## Requirements
 - Minecraft **1.12.2** with **Forge 14.23.5.2860+** or **[Cleanroom](https://github.com/CleanroomMC/Cleanroom)**
-- **[Create Legacy+](https://github.com/crunkazcanbe/Create-Legacy-Plus/releases)** 26w45b or newer (and its
+- **[Create Legacy+](https://github.com/crunkazcanbe/Create-Legacy-Plus/releases)** 26w50a or newer (and its
   requirements: MelonLib, CTM, MixinBooter)
 - Optional: JEI / HEI
 

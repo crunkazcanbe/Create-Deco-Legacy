@@ -1,0 +1,22 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "pattern": [
+  "XXX",
+  "XXX",
+  "XXX"
+ ],
+ "key": {
+  "X": {
+   "item": "createdeco:netherite_nugget"
+  }
+ },
+ "result": {
+  "item": "futuremc:netherite_ingot"
+ },
+ "conditions": [
+  {
+   "type": "forge:mod_loaded",
+   "modid": "futuremc"
+  }
+ ]
+}

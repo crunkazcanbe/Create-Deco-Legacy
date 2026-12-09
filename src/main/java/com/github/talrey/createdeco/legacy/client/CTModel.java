@@ -32,7 +32,12 @@ public final class CTModel implements IBakedModel {
 
     public static final class Def {
         final TextureAtlasSprite conn; final Type type; final boolean sidesOnly;
-        public Def(TextureAtlasSprite conn, Type type, boolean sidesOnly) { this.conn = conn; this.type = type; this.sidesOnly = sidesOnly; }
+        /** RECTANGLE only: Create's "_large" vault sheet (has the middle tiles a 3-wide container needs), else null */
+        final TextureAtlasSprite large; final boolean front;
+        public Def(TextureAtlasSprite conn, Type type, boolean sidesOnly) { this(conn, type, sidesOnly, null, false); }
+        public Def(TextureAtlasSprite conn, Type type, boolean sidesOnly, TextureAtlasSprite large, boolean front) {
+            this.conn = conn; this.type = type; this.sidesOnly = sidesOnly; this.large = large; this.front = front;
+        }
     }
 
     private final IBakedModel inner;
@@ -54,7 +59,10 @@ public final class CTModel implements IBakedModel {
         for (int i = 0; i < base.size(); i++) {
             BakedQuad q = base.get(i);
             Def d = this.defs.get(q.getSprite());
-            BakedQuad r = d == null || (d.sidesOnly && q.getFace().getAxis() == axisOf(state)) ? q : this.connect(q, d, ctx, state);
+            // catwalks (Create Deco CatwalkCTBehaviour): only the floor's top/bottom faces connect
+            boolean skip = d == null || (d.sidesOnly && q.getFace().getAxis() == axisOf(state))
+                    || (d.type == Type.OMNIDIRECTIONAL && q.getFace().getAxis() != EnumFacing.Axis.Y);
+            BakedQuad r = skip ? q : this.connect(q, d, ctx, state);
             if (r != q && out == null) { out = new ArrayList<>(base.size()); out.addAll(base.subList(0, i)); }
             if (out != null) out.add(r);
         }
@@ -88,7 +96,11 @@ public final class CTModel implements IBakedModel {
         if (idx < 0 || idx >= n * n) return q;
         BakedQuad[] cache = this.tiles.computeIfAbsent(q, k -> new BakedQuad[n * n]);
         BakedQuad c = cache[idx];
-        if (c == null) cache[idx] = c = retex(q, d.conn, idx % n, idx / n, n);
+        if (c == null) {
+            // medium sheet has no middle column (2-wide vaults); a middle tile (or a 3-high front) = 3 wide -> large sheet
+            boolean big = d.large != null && (idx % n == 2 || (d.front && idx / n == 1));
+            cache[idx] = c = retex(q, big ? d.large : d.conn, idx % n, idx / n, n);
+        }
         return c;
     }
 

@@ -142,14 +142,15 @@ ITEM = {
     'minecraft:white_dye': {'ore': 'dyeWhite'},
     'minecraft:copper_door': {'item': 'createdeco:copper_door'},
     'minecraft:item_frame': {'item': 'minecraft:item_frame'}, 'minecraft:vine': {'item': 'minecraft:vine'},
-    'minecraft:barrel': {'ore': 'chestWood'},   # no barrel in 1.12
+    'minecraft:barrel': {'ore': 'chestWood'},
+    'minecraft:netherite_ingot': {'ore': 'ingotNetherite'},   # no barrel in 1.12
     'create:item_vault': {'item': 'create:item_vault'},
     'create:brass_sheet': {'ore': 'plateBrass'}, 'create:copper_sheet': {'ore': 'plateCopper'}, 'create:golden_sheet': {'ore': 'plateGold'},
     # 1.12 has neither: closest light sources of the right colour
     'minecraft:glow_berries': {'ore': 'dustGlowstone'}, 'minecraft:soul_torch': {'item': 'minecraft:prismarine_crystals'},
 }
-ITEM_OUT = {'create:placard': {'item': 'create:placard'}}
-NO_112 = ('netherite',)
+ITEM_OUT = {'create:placard': {'item': 'create:placard'}, 'minecraft:netherite_ingot': {'item': 'futuremc:netherite_ingot'}}
+NO_112 = ()   # netherite: Future MC (futuremc:netherite_ingot / ingotNetherite) stands in for 1.16+ netherite
 
 
 def ing(x):
@@ -239,6 +240,7 @@ def convert_recipes():
                         ings.append(to112(s))
                     r['ingredients'] = ings
                 r['result'] = out
+                if 'netherite_ingot' in json.dumps(r): r['conditions'] = [{'type': 'forge:mod_loaded', 'modid': 'futuremc'}]
                 write(rdir / (name + '.json'), r); n += 1
             elif t == 'minecraft:stonecutting':
                 s = ing(d['ingredient']); out = result(d['result'])
@@ -336,6 +338,7 @@ def main():
         p = k.split('.')
         if p[0] == 'block':
             lines.append(f'tile.createdeco.{".".join(p[2:])}.name={v}')
+            if p[2].endswith('_lamp'): lines.append(f'tile.createdeco.{p[2]}_lit.name={v}')   # lit twin block (TOP / Waila name)
             if p[2].endswith('_door'): lines.append(f'item.createdeco.{p[2]}.name={v}')   # ItemDoor uses item.*
         elif p[0] == 'item': lines.append(f'item.createdeco.{".".join(p[2:])}.name={v}')
         elif p[0] == 'itemGroup': lines.append(f'{k}={v}')
